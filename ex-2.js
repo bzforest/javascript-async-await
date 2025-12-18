@@ -14,7 +14,9 @@ let getJohnProfile = () => {
 
 // Start coding here
 
-getJohnProfile().catch(error => {
+function showError(error) {
   console.log(error);
   
-});
+}
+
+getJohnProfile().catch(showError)

@@ -34,18 +34,17 @@ let getJohnOrders = () => {
 
 // Start coding here
 
-getJohnProfile().then(profile => {
-  return getJohnOrders()
-})
-.then(order => {
-
-})
-
-getJohnProfile().then(profile => {
+function showProfile(profile) {
   console.log(profile);
-  return getJohnOrders();
-})
-.then(order => {
-  console.log(order);
-  
-})
+}
+
+function showOrders(orders) {
+  console.log(orders);
+}
+
+getJohnProfile()
+  .then(function (profile) {
+    showProfile(profile);
+    return getJohnOrders();
+  })
+  .then(showOrders);

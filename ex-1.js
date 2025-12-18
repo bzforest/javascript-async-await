@@ -15,7 +15,9 @@ let getJohnProfile = () => {
 };
 // Start coding here
 
-getJohnProfile().then(result => {
-    console.log(result);
+  function getJohnOrders(profile) {
+    console.log(profile);
     
-  });
+  }
+
+  getJohnProfile().then(getJohnOrders);
