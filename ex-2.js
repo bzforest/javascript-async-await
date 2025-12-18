@@ -13,3 +13,5 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+const onConsoleLog=(data)=>console.log(data);
+getJohnProfile().then(onConsoleLog).catch(onConsoleLog);

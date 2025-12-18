@@ -33,3 +33,28 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+function onScreen(data) {
+  console.log(data);
+}
+
+getJohnProfile()
+  .then(onScreen)
+  .then(getJohnOrders)
+  .then(onScreen)
+  .catch(onScreen);
+
+
+
+
+
+
+  
+// getJohnProfile()
+// .then((profile)=>{
+//   console.log(profile);
+//   return getJohnOrders();
+// })
+// .then((order)=>{
+//   console.log(order);
+// })
+// .catch((error)=>onScreen);
