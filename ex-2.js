@@ -12,4 +12,9 @@ let getJohnProfile = () => {
   });
 };
 
-// Start coding here
+function error (error) {
+  console.log(error)
+}
+
+getJohnProfile()
+  .catch(error)
